@@ -4,4 +4,4 @@
 `Temas trabajados:`
 * **Arduino** _(Código - Conexiones - Caracteristicas)_
 * **Elementos** _(Microchip - Microcontrolador)_
-* **Ayudas para pryectos** _(Código morse)_
+* **Ayudas para proyectos** _(Código morse)_
